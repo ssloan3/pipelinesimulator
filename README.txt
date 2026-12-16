@@ -11,8 +11,6 @@ Instructions:
 instruction files that can be run on the simulator.
 5. Please copy these instruction files directly from the .txt file as provided 
 and ensure that no extra whitespace or hidden characters (/r) are included.
- - Note: if running input.txt gives an infinite loop or gives incorrect results, then there are hidden characters
-   in the loop. I couldn't figure out how to resolve this problem. 
 6. The program can be compiled with the command:
     g++ -g -o project project.cpp simulator.cpp Cache.cpp MainMemory.cpp RegisterFile.cpp BranchPredictor.cpp
     (It might take a second to compile)
